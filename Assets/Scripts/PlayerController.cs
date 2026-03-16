@@ -18,6 +18,11 @@ public class PlayerController : MonoBehaviour
     float previousRotation;
     int activePowerUps;
 
+    private void Awake() 
+    {
+        DontDestroyOnLoad(this.gameObject);
+    }
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {

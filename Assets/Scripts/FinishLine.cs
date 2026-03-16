@@ -21,12 +21,17 @@ public class FinishLine : MonoBehaviour
         { 
             winnerParticles.Play();
             winnerText.gameObject.SetActive(true);
-            Invoke("ReloadScene", sceneRestartDelay);
+            Invoke("LoadNextLevel", sceneRestartDelay);
         }
     }
 
     void ReloadScene()
     {
         SceneManager.LoadScene(0);
+    }
+
+    void LoadNextLevel()
+    {
+        SceneController.sceneControllerInstance.NextLevel();
     }
 }
